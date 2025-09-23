@@ -46,5 +46,30 @@ Screenshots:
 - History Screen
 <img width="398" height="861" alt="image" src="https://github.com/user-attachments/assets/663f5ab2-296c-4ba4-ab10-96f0772088bc" />
 
+- GPS Disabled Screen
+<img width="411" height="869" alt="image" src="https://github.com/user-attachments/assets/4d599103-afde-4591-8026-fc815c681b13" />
+
+🚀 Getting Started
+1. Clone the repo
+- git clone https://github.com/<your-username>/weathering-with-you.git
+- cd weathering-with-you
+
+2. Open in Android Studio
+- Minimum Android Studio Ladybug or newer
+- Compile SDK: 36
+- Minimum SDK: 24
+
+3. Setup Firebase (Optional)
+- Create a Firebase project in Firebase Console
+- Enable Email/Password and Google Sign-In authentication
+- Add google-services.json under app/
+
+4. Setup OpenWeather API
+- Get a free API key from OpenWeather
+- Add it in your local.properties:
+- WEATHER_API_KEY=your_api_key_here
+
+5. Run the App 🚀
+
 
 
