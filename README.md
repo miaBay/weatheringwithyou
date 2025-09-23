@@ -24,6 +24,7 @@ Features
   > Friendly error messages for sign-in failures (invalid credentials, no Google accounts, etc.)
   > Alert dialogs for specific authentication & location errors
 
+
 🛠️ Tech Stack
 - Language: Kotlin
 - UI: Jetpack Compose, Material3
@@ -35,6 +36,7 @@ Features
 - Network: Retrofit + OkHttp (OpenWeather API)
 - Authentication: Firebase Auth (Email/Password, Google Sign-In, Credential Manager)
 - Animations: Lottie
+
 
 Screenshots:
 - Login/SignUp Screen
@@ -48,6 +50,7 @@ Screenshots:
 
 - GPS Disabled Screen
 <img width="411" height="869" alt="image" src="https://github.com/user-attachments/assets/4d599103-afde-4591-8026-fc815c681b13" />
+
 
 🚀 Getting Started
 1. Clone the repo
@@ -70,6 +73,7 @@ Screenshots:
 - WEATHER_API_KEY=your_api_key_here
 
 5. Run the App 🚀
+
 
 ---
 ## 📫 Connect with Me  
