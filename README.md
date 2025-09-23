@@ -32,17 +32,26 @@ Friendly error messages for sign-in failures (invalid credentials, no Google acc
 Alert dialogs for specific authentication & location errors
 
 🛠️ Tech Stack
+- Language: Kotlin
+- UI: Jetpack Compose, Material3
+- Architecture: MVVM (ViewModel + Repository)
+- Async: Kotlin Coroutines + Flow + StateFlow
+- Dependency Injection: Hilt (Dagger)
+- Local Storage: Room Database
+- Preferences: DataStore + SharedPreferences
+- Network: Retrofit + OkHttp (OpenWeather API)
+- Authentication: Firebase Auth (Email/Password, Google Sign-In, Credential Manager)
+- Animations: Lottie
 
-Language: Kotlin
+Screenshots:
+- Login/SignUp Screen
+<img width="544" height="866" alt="image" src="https://github.com/user-attachments/assets/119be8ea-6c2d-4bcf-a35e-fce005799e37" />
 
-UI: Jetpack Compose, Material3
+- Weather Screen
+<img width="412" height="861" alt="image" src="https://github.com/user-attachments/assets/a9073524-e981-4512-9a1c-0877c14a0a24" />
 
-Architecture: MVVM (ViewModel + Repository)
+- History Screen
+<img width="398" height="861" alt="image" src="https://github.com/user-attachments/assets/663f5ab2-296c-4ba4-ab10-96f0772088bc" />
 
-Async: Kotlin Coroutines + Flow + StateFlow
-Dependency Injection: Hilt (Dagger)
-Local Storage: Room Database
-Preferences: DataStore + SharedPreferences
-Network: Retrofit + OkHttp (OpenWeather API)
-Authentication: Firebase Auth (Email/Password, Google Sign-In, Credential Manager)
-Animations: Lottie
+
+
