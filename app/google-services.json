@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "338067148184",
+    "project_id": "weatheringwithyou-8d6f7",
+    "storage_bucket": "weatheringwithyou-8d6f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338067148184:android:ff8c27ce43468c0aeeafed",
+        "android_client_info": {
+          "package_name": "com.example.weatheringwithyou"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338067148184-4d73sqhgqtnci8t4ut9j3b6p66j8agsh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.weatheringwithyou",
+            "certificate_hash": "1f763256a34a79dc8d2c2f0bc8a3651f8bac3e5b"
+          }
+        },
+        {
+          "client_id": "338067148184-jbrg83o2eb3shbdsd73l1cct44igd0s9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS2AKNCgM2asR2hW_VECTap59tyWgPnmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338067148184-jbrg83o2eb3shbdsd73l1cct44igd0s9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
