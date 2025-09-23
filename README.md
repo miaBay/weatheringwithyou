@@ -71,5 +71,8 @@ Screenshots:
 
 5. Run the App 🚀
 
+---
+## 📫 Connect with Me  
 
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/miko-galabay-10b748107/)  
+[![GitHub](https://img.shields.io/badge/GitHub-MikoGalabay-black?logo=github)](https://github.com/miaBay)
