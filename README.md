@@ -41,5 +41,4 @@ Local Storage: Room Database
 Preferences: DataStore + SharedPreferences
 Network: Retrofit + OkHttp (OpenWeather API)
 Authentication: Firebase Auth (Email/Password, Google Sign-In, Credential Manager)
-
 Animations: Lottie
