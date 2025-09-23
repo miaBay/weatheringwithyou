@@ -36,12 +36,11 @@ class WeatherViewModelTest {
         Dispatchers.setMain(testDispatcher)
 
         repository = mockk()
-        context = mockk(relaxed = true)
 
         // default: history flow
         every { repository.getWeatherHistory() } returns MutableStateFlow(emptyList())
 
-        viewModel = WeatherViewModel(repository, context)
+        viewModel = WeatherViewModel(repository)
     }
 
     @After

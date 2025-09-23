@@ -1,4 +1,4 @@
-import com.android.build.api.variant.BuildConfigField
+import com.android.build.gradle.internal.cxx.configure.gradleLocalProperties
 
 plugins {
     alias(libs.plugins.android.application)
@@ -15,6 +15,9 @@ plugins {
 android {
     namespace = "com.example.weatheringwithyou"
     compileSdk = 36
+    buildFeatures {
+        buildConfig = true
+    }
 
     defaultConfig {
         applicationId = "com.example.weatheringwithyou"
@@ -22,6 +25,13 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+
+        val apiKey = gradleLocalProperties(rootDir, providers).getProperty("WEATHER_API_KEY")
+        buildConfigField(
+            "String",
+            "WEATHER_API_KEY",
+            "\"${apiKey}\""
+        )
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

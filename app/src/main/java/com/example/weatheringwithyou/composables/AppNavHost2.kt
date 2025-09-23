@@ -1,16 +1,13 @@
 package com.example.weatheringwithyou.composables
 
-import androidx.activity.compose.LocalActivity
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.IntentSenderRequest
 import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.weatheringwithyou.MainActivity
 import com.example.weatheringwithyou.screens.AuthenticationScreen
 import com.example.weatheringwithyou.screens.LocationWeatherScreen
-import com.example.weatheringwithyou.screens.WeatherLoginScreen
 import com.example.weatheringwithyou.utils.Screen
 import com.example.weatheringwithyou.viewmodels.LocationPermissionViewModel
 import com.google.firebase.auth.FirebaseAuth

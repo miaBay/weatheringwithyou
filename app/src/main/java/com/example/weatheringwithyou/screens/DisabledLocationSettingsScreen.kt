@@ -40,7 +40,7 @@ fun DisabledLocationSettingsScreen(onOpenSettingsClick: () -> Unit) {
         // Icon
         Icon(
             imageVector = Icons.Default.LocationOn,
-            contentDescription = "Location Permission Denied",
+            contentDescription = "Location Settings Disabled",
             modifier = Modifier.size(64.dp),
             tint = Color(0xFFD32F2F) // red tone to indicate denied
         )
@@ -48,7 +48,7 @@ fun DisabledLocationSettingsScreen(onOpenSettingsClick: () -> Unit) {
         Spacer(modifier = Modifier.height(12.dp))
 
         Text(
-            "Permission Required ⚠️",
+            "Enabled Location Needed ⚠️",
             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
             color = Color(0xFF333333)
         )
