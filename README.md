@@ -3,26 +3,26 @@ A modern Android weather application built with Jetpack Compose and Firebase Aut
 
 Features
 - User Authentication
-  Email/Password registration & login (Firebase Auth)
-  Google Sign-In integration
+  > Email/Password registration & login (Firebase Auth)
+  > Google Sign-In integration
 - Weather Information
-  Shows current weather (city, country, temperature in °C, sunrise & sunset)
-  Weather icons adapt dynamically (☀️ 🌙 🌧️ depending on time & condition)
-  Weather background animations using Lottie
+  > Shows current weather (city, country, temperature in °C, sunrise & sunset)
+  > Weather icons adapt dynamically (☀️ 🌙 🌧️ depending on time & condition)
+  > Weather background animations using Lottie
 - Tabs Navigation
-  Current Weather Tab → displays the latest weather for the current location
-  History Tab → stores previously fetched weather reports locally using Room
+  > Current Weather Tab → displays the latest weather for the current location
+  > History Tab → stores previously fetched weather reports locally using Room
 - Location Handling
-  Detects if GPS is disabled and prompts the user with a resolution dialog
-  Permission handling for fine & coarse location access
-  Handles denied permissions gracefully with dedicated UI screens
+  > Detects if GPS is disabled and prompts the user with a resolution dialog
+  > Permission handling for fine & coarse location access
+  > Handles denied permissions gracefully with dedicated UI screens
 - Connectivity Handling
-  Detects no-internet scenarios and shows a themed "No Connection" screen
+  > Detects no-internet scenarios and shows a themed "No Connection" screen
 - Offline Support
-  Saves weather history in Room database for offline access
+  > Saves weather history in Room database for offline access
 - Error Handling
-  Friendly error messages for sign-in failures (invalid credentials, no Google accounts, etc.)
-  Alert dialogs for specific authentication & location errors
+  > Friendly error messages for sign-in failures (invalid credentials, no Google accounts, etc.)
+  > Alert dialogs for specific authentication & location errors
 
 🛠️ Tech Stack
 - Language: Kotlin
