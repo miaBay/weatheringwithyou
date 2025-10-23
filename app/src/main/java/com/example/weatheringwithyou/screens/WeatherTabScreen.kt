@@ -18,7 +18,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.example.weatheringwithyou.BuildConfig
-import com.example.weatheringwithyou.utils.Constants.API_KEY
 import com.example.weatheringwithyou.viewmodels.WeatherViewModel
 
 @Composable
@@ -53,7 +52,7 @@ fun WeatherTabScreen(
             0 -> CurrentWeatherScreen(
                 viewModel,
                 onRetry = {
-                    viewModel.fetchWeather(latitude, longitude, API_KEY)
+                    viewModel.fetchWeather(latitude, longitude, BuildConfig.WEATHER_API_KEY)
                 })
             1 -> WeatherHistoryScreen()
         }
